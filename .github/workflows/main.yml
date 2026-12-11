@@ -33,7 +33,7 @@ jobs:
           TAG_COMMIT: false
 
           # API key to authenticate with NuGet server
-          NUGET_KEY: ${{secrets.ETSOONugetKey}}
+          NUGET_KEY: ${{ steps.login.outputs.NUGET_API_KEY }}
 
       - name: Publish com.etsoo.ApiModel on version change
         uses: alirezanet/publish-nuget@v3.1.0
@@ -45,4 +45,4 @@ jobs:
           TAG_COMMIT: false
 
           # API key to authenticate with NuGet server
-          NUGET_KEY: ${{secrets.ETSOONugetKey}}
+          NUGET_KEY: ${{ steps.login.outputs.NUGET_API_KEY }}
