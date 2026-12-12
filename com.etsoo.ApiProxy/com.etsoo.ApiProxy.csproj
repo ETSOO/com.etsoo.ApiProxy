@@ -31,9 +31,9 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="com.etsoo.GoogleApi" Version="1.0.45" />
-    <PackageReference Include="Microsoft.Extensions.Caching.Abstractions" Version="10.0.14" />
-    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.14" />
+    <PackageReference Include="com.etsoo.GoogleApi" Version="1.0.46" />
+    <PackageReference Include="Microsoft.Extensions.Caching.Abstractions" Version="10.0.16" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.16" />
   </ItemGroup>
 
   <ItemGroup>
